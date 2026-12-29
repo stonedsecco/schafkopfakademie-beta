@@ -1,4 +1,4 @@
-const CACHE='beta-schafkopf-v1.3-beta.1';
+const CACHE='beta-schafkopf-v1.3-beta.2';
 const ASSETS=['./','./index.html','./manifest.webmanifest','./icon.svg','./icon.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS))));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{const keys=await caches.keys();await Promise.all(keys.filter(k=>k.startsWith('beta-schafkopf-')&&k!==CACHE).map(k=>caches.delete(k)));await self.clients.claim()})()));
