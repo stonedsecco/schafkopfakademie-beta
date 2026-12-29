@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192" role="img" aria-label="Schafkopf Beta">
+<rect width="192" height="192" rx="36" fill="#164c38"/>
+<circle cx="96" cy="81" r="55" fill="#f2d98e"/>
+<ellipse cx="47" cy="91" rx="17" ry="25" fill="#e9c9a2" transform="rotate(-18 47 91)"/>
+<ellipse cx="145" cy="91" rx="17" ry="25" fill="#e9c9a2" transform="rotate(18 145 91)"/>
+<circle cx="69" cy="59" r="25" fill="#fff9eb"/><circle cx="95" cy="45" r="27" fill="#fff9eb"/><circle cx="123" cy="57" r="25" fill="#fff9eb"/>
+<ellipse cx="96" cy="91" rx="44" ry="42" fill="#f5e3c8"/>
+<circle cx="81" cy="85" r="5" fill="#183a30"/><circle cx="111" cy="85" r="5" fill="#183a30"/>
+<ellipse cx="96" cy="104" rx="10" ry="7" fill="#8b5b4e"/><path d="M96 110v7m0 0q-8 9-16 0m16 0q8 9 16 0" fill="none" stroke="#8b5b4e" stroke-width="3" stroke-linecap="round"/>
+<rect x="20" y="144" width="152" height="33" rx="10" fill="#f6c453"/>
+<text x="96" y="167" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="bold" fill="#153f2e">BETA</text>
+</svg>
